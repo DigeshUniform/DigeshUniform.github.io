@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digesh — Luxury Textile House · Istanbul</title>
+  <meta name="description" content="Digesh is an Istanbul textile house uniting heritage craft and engineered performance — selvedge denim, ceremonial dress and advanced technical fabrics." />
+  <meta name="theme-color" content="#0E1D46" />
+
+  <!-- Pre-paint: set theme + language/direction before first paint (no flash) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("digesh-theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        if (t === "dark") document.documentElement.classList.add("dark");
+        var sup = ["tr", "en", "ar"];
+        var l = localStorage.getItem("digesh-lang");
+        if (!l) { var n = (navigator.language || "en").slice(0, 2).toLowerCase(); l = sup.indexOf(n) > -1 ? n : "en"; }
+        document.documentElement.setAttribute("lang", l);
+        document.documentElement.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="icon" href="assets/img/brand/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/img/brand/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Digesh — Luxury Textile House · Istanbul" />
+  <meta property="og:description" content="Heritage craft meets engineered performance. Woven in Istanbul." />
+  <meta property="og:image" content="assets/img/texture/denim-weave-macro.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Inter:wght@400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+
+<body class="surface font-body antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:btn focus:btn--gold">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header on-hero">
+    <div class="container flex items-center justify-between h-20 lg:h-24">
+      <!-- Brand -->
+      <a href="index.html" class="flex items-center gap-3 shrink-0" aria-label="Digesh — home">
+        <span class="brand-mark h-9 w-9 lg:h-10 lg:w-10" aria-hidden="true"></span>
+        <span class="font-display text-2xl lg:text-[1.7rem] tracking-[0.22em] leading-none mt-1">DIGESH</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex items-center gap-9" aria-label="Primary">
+        <a href="index.html" class="nav-link" aria-current="page" data-i18n="nav.home">Home</a>
+        <a href="collections.html" class="nav-link" data-i18n="nav.collections">Collections</a>
+        <a href="technology.html" class="nav-link" data-i18n="nav.technology">Technology</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.atelier">Atelier</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <div class="hidden sm:flex items-center gap-0.5 ltr:mr-1 rtl:ml-1" role="group" aria-label="Language">
+          <button type="button" class="lang-flag" data-lang="tr" aria-label="Türkçe">
+            <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#E30A17"/><circle cx="25" cy="20" r="9" fill="#fff"/><circle cx="28" cy="20" r="7.2" fill="#E30A17"/><polygon points="38,15.8 39,18.6 42,18.7 39.6,20.5 40.5,23.4 38,21.7 35.5,23.4 36.4,20.5 34,18.7 37,18.6" fill="#fff"/></svg>
+            <span class="lang-code">TR</span>
+          </button>
+          <button type="button" class="lang-flag" data-lang="en" aria-label="English">
+            <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3.5"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="13"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg>
+            <span class="lang-code">EN</span>
+          </button>
+          <button type="button" class="lang-flag" data-lang="ar" aria-label="العربية">
+            <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#0E6A33"/><rect x="12" y="26" width="36" height="2.3" rx="1.1" fill="#fff"/><path d="M12 27 l-3 -1.6 v3.2 z" fill="#fff"/><rect x="14" y="13" width="32" height="1.6" rx="0.8" fill="#fff" opacity="0.92"/></svg>
+            <span class="lang-code">AR</span>
+          </button>
+        </div>
+
+        <button type="button" class="header-icon" data-theme-toggle aria-label="Switch light / dark theme" data-i18n-attr="aria-label:a11y.theme">
+          <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        </button>
+
+        <button type="button" class="header-icon lg:hidden" data-menu-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label:nav.menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu lg:hidden" id="mobile-menu">
+    <div class="container h-full flex flex-col">
+      <div class="flex items-center justify-between h-20">
+        <span class="font-display text-2xl tracking-[0.22em] mt-1">DIGESH</span>
+        <div class="flex items-center gap-1">
+          <button type="button" class="header-icon" data-theme-toggle aria-label="Switch light / dark theme" data-i18n-attr="aria-label:a11y.theme">
+            <svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+            <svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+          </button>
+          <button type="button" class="header-icon" data-menu-close aria-label="Close menu" data-i18n-attr="aria-label:nav.close">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="flex flex-col gap-6 mt-10" aria-label="Mobile">
+        <a href="index.html" class="font-display text-4xl" data-i18n="nav.home">Home</a>
+        <a href="collections.html" class="font-display text-4xl" data-i18n="nav.collections">Collections</a>
+        <a href="technology.html" class="font-display text-4xl" data-i18n="nav.technology">Technology</a>
+        <a href="about.html" class="font-display text-4xl" data-i18n="nav.atelier">Atelier</a>
+        <a href="contact.html" class="font-display text-4xl" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="mt-auto pb-10">
+        <div class="gold-rule mb-6"></div>
+        <div class="flex items-center gap-3" role="group" aria-label="Language">
+          <button type="button" class="lang-flag" data-lang="tr" aria-label="Türkçe">
+            <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#E30A17"/><circle cx="25" cy="20" r="9" fill="#fff"/><circle cx="28" cy="20" r="7.2" fill="#E30A17"/><polygon points="38,15.8 39,18.6 42,18.7 39.6,20.5 40.5,23.4 38,21.7 35.5,23.4 36.4,20.5 34,18.7 37,18.6" fill="#fff"/></svg>
+            <span class="lang-code">TR</span>
+          </button>
+          <button type="button" class="lang-flag" data-lang="en" aria-label="English">
+            <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="3.5"/><path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="13"/><path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="7"/></svg>
+            <span class="lang-code">EN</span>
+          </button>
+          <button type="button" class="lang-flag" data-lang="ar" aria-label="العربية">
+            <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#0E6A33"/><rect x="12" y="26" width="36" height="2.3" rx="1.1" fill="#fff"/><path d="M12 27 l-3 -1.6 v3.2 z" fill="#fff"/><rect x="14" y="13" width="32" height="1.6" rx="0.8" fill="#fff" opacity="0.92"/></svg>
+            <span class="lang-code">AR</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO (scroll-scrub video) ============ -->
+    <section class="hero-scroll" aria-label="Digesh">
+      <div class="hero-sticky">
+        <video class="hero-video" playsinline muted preload="auto" poster="assets/img/texture/denim-weave-macro.jpg">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-veil"></div>
+
+        <div class="hero-content">
+          <div class="container h-full flex flex-col justify-center">
+            <div class="max-w-3xl">
+              <span class="eyebrow mb-6" data-i18n="home.hero.eyebrow">Istanbul · Est. 1986</span>
+              <h1 class="display font-display text-ivory-50 text-balance" data-i18n-html="home.hero.title">The Material<br>of Distinction</h1>
+              <p class="mt-7 text-lg md:text-xl leading-relaxed text-ivory-100/80 max-w-xl text-pretty" data-i18n="home.hero.sub">A textile house where centuries of craft meet engineered performance — woven, dyed and finished in Istanbul.</p>
+              <div class="mt-10 flex flex-wrap items-center gap-4">
+                <a href="collections.html" class="btn btn--gold" data-i18n="cta.explore">Explore collections</a>
+                <a href="technology.html" class="btn btn--outline" data-i18n="cta.technology">Our technology</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute inset-x-0 bottom-7 flex flex-col items-center gap-3 text-ivory-100/80" data-scroll-cue>
+            <span class="text-[0.62rem] uppercase tracking-luxe" data-i18n="home.hero.scroll">Scroll to begin</span>
+            <span class="scroll-cue-dot animate-scroll-cue"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTRO + STATS ============ -->
+    <section class="section surface">
+      <div class="container grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div class="lg:col-span-5 reveal">
+          <span class="eyebrow mb-6" data-i18n="home.intro.eyebrow">The House of Digesh</span>
+          <h2 class="display-sm font-display text-balance" data-i18n="home.intro.title">Heritage, woven with precision.</h2>
+        </div>
+        <div class="lg:col-span-7 reveal" style="--reveal-delay:120ms">
+          <p class="lede text-pretty" data-i18n="home.intro.body">From raw selvedge denim to ceremonial dress and advanced technical fabrics, Digesh unites the patience of the loom with the rigour of the laboratory. Every metre is conceived, tested and finished to a single standard — uncompromising.</p>
+          <div class="grid grid-cols-3 gap-6 mt-12 pt-10 border-t hairline">
+            <div>
+              <div class="font-display text-4xl md:text-5xl text-gold" data-i18n="home.intro.stat1.num">38</div>
+              <div class="mt-2 text-xs uppercase tracking-wide2 text-faint" data-i18n="home.intro.stat1.label">Years of craft</div>
+            </div>
+            <div>
+              <div class="font-display text-4xl md:text-5xl text-gold" data-i18n="home.intro.stat2.num">120+</div>
+              <div class="mt-2 text-xs uppercase tracking-wide2 text-faint" data-i18n="home.intro.stat2.label">Proprietary weaves</div>
+            </div>
+            <div>
+              <div class="font-display text-4xl md:text-5xl text-gold" data-i18n="home.intro.stat3.num">26</div>
+              <div class="mt-2 text-xs uppercase tracking-wide2 text-faint" data-i18n="home.intro.stat3.label">Countries served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTIONS ============ -->
+    <section class="section-sm surface-sunken" id="collections">
+      <div class="container">
+        <div class="max-w-2xl mb-12 reveal">
+          <span class="eyebrow mb-5" data-i18n="home.collections.eyebrow">Collections</span>
+          <h2 class="display-sm font-display text-balance" data-i18n="home.collections.title">Five disciplines, one standard.</h2>
+          <p class="mt-5 text-soft text-pretty" data-i18n="home.collections.body">Each collection is a study in a single material language — engineered for those who recognise the difference.</p>
+        </div>
+
+        <!-- Featured pair -->
+        <div class="grid md:grid-cols-2 gap-5 lg:gap-6">
+          <a href="collections.html#denim" class="group collection-card reveal">
+            <div class="media-frame clip-in">
+              <picture>
+                <source srcset="assets/img/collections/denim-selvedge-stack.webp" type="image/webp" />
+                <img src="assets/img/collections/denim-selvedge-stack.jpg" alt="A stack of folded raw selvedge denim with a tan leather Digesh patch" loading="lazy" width="1120" height="1400" />
+              </picture>
+              <div class="img-overlay"></div>
+              <div class="absolute inset-x-0 bottom-0 p-7 lg:p-9 text-ivory-50">
+                <span class="font-display text-gold-300 text-sm">01</span>
+                <h3 class="font-display text-3xl lg:text-4xl mt-1" data-i18n="col.denim.name">Selvedge Denim</h3>
+                <p class="mt-2 text-ivory-100/75 text-sm max-w-sm" data-i18n="col.denim.desc">Loom-woven indigo, finished by hand and built to age beautifully.</p>
+              </div>
+            </div>
+          </a>
+          <a href="collections.html#heritage" class="group collection-card reveal" style="--reveal-delay:100ms">
+            <div class="media-frame clip-in" style="--reveal-delay:100ms">
+              <picture>
+                <source srcset="assets/img/collections/heritage-ceremonial-mannequin.webp" type="image/webp" />
+                <img src="assets/img/collections/heritage-ceremonial-mannequin.jpg" alt="A navy ceremonial dress jacket with gold cord and embroidered Digesh monogram" loading="lazy" width="1120" height="1400" />
+              </picture>
+              <div class="img-overlay"></div>
+              <div class="absolute inset-x-0 bottom-0 p-7 lg:p-9 text-ivory-50">
+                <span class="font-display text-gold-300 text-sm">02</span>
+                <h3 class="font-display text-3xl lg:text-4xl mt-1" data-i18n="col.heritage.name">Heritage &amp; Ceremony</h3>
+                <p class="mt-2 text-ivory-100/75 text-sm max-w-sm" data-i18n="col.heritage.desc">Dress and ceremonial garments, gold-threaded and tailored to order.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Trio -->
+        <div class="grid sm:grid-cols-3 gap-5 lg:gap-6 mt-5 lg:mt-6">
+          <a href="collections.html#field" class="group collection-card reveal">
+            <div class="media-frame clip-in">
+              <picture>
+                <source srcset="assets/img/collections/field-camo-shirt-model.webp" type="image/webp" />
+                <img src="assets/img/collections/field-camo-shirt-model.jpg" alt="A model wearing a Digesh woven-camouflage field shirt" loading="lazy" width="1120" height="1400" />
+              </picture>
+              <div class="img-overlay"></div>
+              <div class="absolute inset-x-0 bottom-0 p-6 text-ivory-50">
+                <span class="font-display text-gold-300 text-sm">03</span>
+                <h3 class="font-display text-2xl mt-1" data-i18n="col.field.name">Field &amp; Tactical</h3>
+              </div>
+            </div>
+          </a>
+          <a href="collections.html#essentials" class="group collection-card reveal" style="--reveal-delay:90ms">
+            <div class="media-frame clip-in" style="--reveal-delay:90ms">
+              <picture>
+                <source srcset="assets/img/collections/essentials-hoodie-navy.webp" type="image/webp" />
+                <img src="assets/img/collections/essentials-hoodie-navy.jpg" alt="A navy Digesh hoodie with an embroidered D monogram" loading="lazy" width="1120" height="1400" />
+              </picture>
+              <div class="img-overlay"></div>
+              <div class="absolute inset-x-0 bottom-0 p-6 text-ivory-50">
+                <span class="font-display text-gold-300 text-sm">04</span>
+                <h3 class="font-display text-2xl mt-1" data-i18n="col.essentials.name">Technical Essentials</h3>
+              </div>
+            </div>
+          </a>
+          <a href="collections.html#accessories" class="group collection-card reveal" style="--reveal-delay:180ms">
+            <div class="media-frame clip-in" style="--reveal-delay:180ms">
+              <picture>
+                <source srcset="assets/img/products/field-cap-and-sleeve.webp" type="image/webp" />
+                <img src="assets/img/products/field-cap-and-sleeve.jpg" alt="A navy Digesh cap and technical sleeve with the monogram" loading="lazy" width="880" height="1100" />
+              </picture>
+              <div class="img-overlay"></div>
+              <div class="absolute inset-x-0 bottom-0 p-6 text-ivory-50">
+                <span class="font-display text-gold-300 text-sm">05</span>
+                <h3 class="font-display text-2xl mt-1" data-i18n="col.accessories.name">Accessories</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="mt-12 reveal">
+          <a href="collections.html" class="btn btn--outline" data-i18n="cta.viewAll">View all collections</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNOLOGY TEASER ============ -->
+    <section class="section surface-contrast grain relative overflow-hidden">
+      <div class="container relative grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <span class="eyebrow mb-6" data-i18n="home.tech.eyebrow">Material Science</span>
+          <h2 class="display-sm font-display text-ivory-50 text-balance" data-i18n="home.tech.title">Engineered at the fibre.</h2>
+          <p class="mt-6 text-ivory-100/70 leading-relaxed max-w-xl text-pretty" data-i18n="home.tech.body">Our atelier and laboratory share one roof. We spin, weave and treat fabrics that regulate temperature, resist the elements and outlast seasons — without ever sacrificing the hand of true textile.</p>
+
+          <div class="mt-10 space-y-7 max-w-xl">
+            <div class="flex gap-5 items-start">
+              <span class="font-display text-gold text-2xl shrink-0 w-8">01</span>
+              <div>
+                <h3 class="font-display text-xl text-ivory-50" data-i18n="home.tech.f1.title">Climate-adaptive weaves</h3>
+                <p class="mt-1 text-ivory-100/60 text-sm" data-i18n="home.tech.f1.desc">Fibre structures that breathe in heat and insulate in cold.</p>
+              </div>
+            </div>
+            <div class="flex gap-5 items-start">
+              <span class="font-display text-gold text-2xl shrink-0 w-8">02</span>
+              <div>
+                <h3 class="font-display text-xl text-ivory-50" data-i18n="home.tech.f2.title">Protective finishes</h3>
+                <p class="mt-1 text-ivory-100/60 text-sm" data-i18n="home.tech.f2.desc">Water, wind and abrasion resistance bonded into the cloth.</p>
+              </div>
+            </div>
+            <div class="flex gap-5 items-start">
+              <span class="font-display text-gold text-2xl shrink-0 w-8">03</span>
+              <div>
+                <h3 class="font-display text-xl text-ivory-50" data-i18n="home.tech.f3.title">Responsible process</h3>
+                <p class="mt-1 text-ivory-100/60 text-sm" data-i18n="home.tech.f3.desc">Reduced-water dyeing and certified, traceable fibres.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10">
+            <a href="technology.html" class="btn btn--gold" data-i18n="cta.technology">Our technology</a>
+          </div>
+        </div>
+
+        <div class="reveal" style="--reveal-delay:120ms">
+          <div class="media-frame clip-in aspect-[4/5]">
+            <picture>
+              <source srcset="assets/img/texture/denim-weave-macro.webp" type="image/webp" />
+              <img src="assets/img/texture/denim-weave-macro.jpg" alt="Macro detail of a Digesh indigo denim weave" loading="lazy" width="1672" height="941" />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="surface py-8 lg:py-10 overflow-hidden border-y hairline" aria-hidden="true">
+      <div class="marquee-track animate-marquee" data-marquee>
+        <span class="flex items-center gap-10 pr-10 font-display text-3xl lg:text-5xl text-faint">
+          <span data-i18n="home.marquee.1">Selvedge Denim</span><span class="text-gold">·</span>
+        </span>
+        <span class="flex items-center gap-10 pr-10 font-display text-3xl lg:text-5xl text-faint">
+          <span data-i18n="home.marquee.2">Ceremonial Dress</span><span class="text-gold">·</span>
+        </span>
+        <span class="flex items-center gap-10 pr-10 font-display text-3xl lg:text-5xl text-faint">
+          <span data-i18n="home.marquee.3">Technical Fabrics</span><span class="text-gold">·</span>
+        </span>
+        <span class="flex items-center gap-10 pr-10 font-display text-3xl lg:text-5xl text-faint">
+          <span data-i18n="home.marquee.4">Field &amp; Tactical</span><span class="text-gold">·</span>
+        </span>
+        <span class="flex items-center gap-10 pr-10 font-display text-3xl lg:text-5xl text-faint">
+          <span data-i18n="home.marquee.5">Woven in Istanbul</span><span class="text-gold">·</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- ============ HERITAGE / ATELIER ============ -->
+    <section class="section surface">
+      <div class="container grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="lg:order-2 reveal" style="--reveal-delay:120ms">
+          <span class="eyebrow mb-6" data-i18n="home.heritage.eyebrow">The Atelier</span>
+          <h2 class="display-sm font-display text-balance" data-i18n="home.heritage.title">Made by hand, on the Bosphorus.</h2>
+          <p class="mt-6 lede text-pretty" data-i18n="home.heritage.body">Three generations of weavers, cutters and embroiderers work from our Istanbul atelier — where the gold-threaded Digesh monogram is set by hand onto every garment.</p>
+          <div class="mt-9">
+            <a href="about.html" class="btn btn--outline" data-i18n="cta.story">Read our story</a>
+          </div>
+        </div>
+        <div class="lg:order-1 reveal">
+          <div class="media-frame clip-in aspect-[5/6]">
+            <picture>
+              <source srcset="assets/img/products/heritage-gold-embroidery.webp" type="image/webp" />
+              <img src="assets/img/products/heritage-gold-embroidery.jpg" alt="Close-up of the gold-threaded Digesh D monogram embroidered on navy ceremonial cloth" loading="lazy" width="880" height="1100" />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING CTA ============ -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0">
+        <picture>
+          <source srcset="assets/img/texture/monogram-twill.webp" type="image/webp" />
+          <img src="assets/img/texture/monogram-twill.jpg" alt="" class="w-full h-full object-cover" loading="lazy" width="1600" height="900" />
+        </picture>
+        <div class="absolute inset-0" style="background:linear-gradient(to right, rgba(6,11,22,.86), rgba(6,11,22,.55))"></div>
+      </div>
+      <div class="container relative section text-ivory-50">
+        <div class="max-w-2xl reveal">
+          <span class="eyebrow mb-6" data-i18n="home.cta.eyebrow">Begin a conversation</span>
+          <h2 class="display-sm font-display text-balance" data-i18n="home.cta.title">Commission the exceptional.</h2>
+          <p class="mt-6 text-ivory-100/75 leading-relaxed text-pretty" data-i18n="home.cta.body">Whether you are sourcing performance textile by the metre or commissioning a bespoke garment, our atelier is ready.</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="contact.html" class="btn btn--gold" data-i18n="cta.enquire">Make an enquiry</a>
+            <a href="collections.html" class="btn btn--outline" data-i18n="cta.viewCollection">View collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="surface-contrast">
+    <div class="container py-16 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5">
+          <div class="flex items-center gap-3">
+            <span class="brand-mark h-10 w-10" aria-hidden="true"></span>
+            <span class="font-display text-2xl tracking-[0.22em] text-ivory-50 mt-1">DIGESH</span>
+          </div>
+          <p class="mt-6 text-ivory-100/55 max-w-sm leading-relaxed text-sm" data-i18n="footer.tagline">A textile house uniting heritage craft and engineered performance, woven in Istanbul since 1986.</p>
+          <div class="mt-8 max-w-sm">
+            <p class="font-display text-lg text-ivory-50" data-i18n="footer.newsletter.title">The Digesh Letter</p>
+            <p class="mt-1 text-ivory-100/55 text-sm" data-i18n="footer.newsletter.body">Occasional notes on new cloth, collections and the atelier.</p>
+            <form class="mt-4 flex items-end gap-3" data-demo-form novalidate>
+              <div class="flex-1">
+                <label class="sr-only" for="nl-email" data-i18n="footer.newsletter.ph">Email address</label>
+                <input id="nl-email" type="email" required class="field !text-ivory-50" placeholder="Email address" data-i18n-attr="placeholder:footer.newsletter.ph" />
+              </div>
+              <button type="submit" class="btn btn--gold shrink-0" data-i18n="footer.newsletter.cta">Subscribe</button>
+            </form>
+            <p class="mt-3 text-xs text-gold" data-form-note hidden data-i18n="contact.form.success">Thank you — your enquiry has been noted.</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 lg:col-start-8">
+          <h3 class="text-xs uppercase tracking-luxe text-ivory-100/40" data-i18n="footer.explore">Explore</h3>
+          <ul class="mt-5 space-y-3 text-ivory-100/75">
+            <li><a href="collections.html" class="link-underline" data-i18n="nav.collections">Collections</a></li>
+            <li><a href="technology.html" class="link-underline" data-i18n="nav.technology">Technology</a></li>
+            <li><a href="about.html" class="link-underline" data-i18n="nav.atelier">Atelier</a></li>
+            <li><a href="contact.html" class="link-underline" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="text-xs uppercase tracking-luxe text-ivory-100/40" data-i18n="footer.connect">Connect</h3>
+          <ul class="mt-5 space-y-3 text-ivory-100/75">
+            <li><a href="#" class="link-underline">Instagram</a></li>
+            <li><a href="#" class="link-underline">LinkedIn</a></li>
+            <li><a href="#" class="link-underline">Pinterest</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-16 pt-8 border-t border-ivory-100/10 flex flex-col sm:flex-row gap-4 sm:items-center justify-between text-xs text-ivory-100/45">
+        <p>© <span data-year>2026</span> Digesh. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <div class="flex items-center gap-6">
+          <a href="#" class="link-underline" data-i18n="footer.privacy">Privacy</a>
+          <a href="#" class="link-underline" data-i18n="footer.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

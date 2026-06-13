@@ -1,0 +1,15 @@
+{
+  "name": "digesh-website",
+  "version": "1.0.0",
+  "description": "Digesh — luxury textile house. Static, multilingual (TR/EN/AR), light/dark, Tailwind.",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --watch",
+    "optimize:img": "python3 ./src/optimize_assets.py",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
