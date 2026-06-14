@@ -177,8 +177,8 @@
     }
 
     function tick() {
-      // ease toward target time for buttery scrubbing
-      currentT += (target - currentT) * 0.12;
+      // ease toward target time for buttery scrubbing (all-intra video → cheap seeks)
+      currentT += (target - currentT) * 0.16;
       if (duration && Math.abs(target - currentT) > 0.001) {
         try {
           video.currentTime = currentT;

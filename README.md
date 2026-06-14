@@ -119,9 +119,26 @@ npm run optimize:img      # reads ../Products, ../Hero, ../*.png → assets/img 
 Or simply replace files in `assets/img/` keeping the same names. Images are served as
 `<picture>` with a WebP source and a JPEG fallback.
 
-The hero video is `assets/video/hero.mp4`. For best results keep it short (8–15 s), muted,
-and ideally H.264 at ≤1080p. A compressed/transcoded version will scrub more smoothly on
-lower-powered devices.
+### Hero video (`assets/video/hero.mp4`)
+
+The hero is **scroll-scrubbed**, so the video must seek to arbitrary frames smoothly. Two
+properties matter most: a small file (fast load) and **frequent keyframes** (cheap seeks).
+The shipped video is encoded **all-intra** (every frame is a keyframe) so any scroll
+position decodes instantly, plus `+faststart` so playback can begin before it fully loads.
+
+To re-encode a new clip the same way (requires `ffmpeg`), and regenerate the matching
+poster from its first frame:
+
+```bash
+ffmpeg -y -i NEW_CLIP.mp4 -an \
+  -vf "scale=1280:-2:flags=lanczos,format=yuv420p" \
+  -c:v libx264 -profile:v high -preset slow -crf 29 \
+  -x264-params "keyint=1:min-keyint=1:scenecut=0" -movflags +faststart \
+  assets/video/hero.mp4
+ffmpeg -y -i assets/video/hero.mp4 -frames:v 1 -q:v 3 assets/img/texture/hero-poster.jpg
+```
+
+Keep the clip short (≈4–8 s); the full scroll of the hero maps to the clip's duration.
 
 ---
 
